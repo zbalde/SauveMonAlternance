@@ -1,0 +1,351 @@
+# portals.yml — Career-Ops Scanner Config
+# Zainoul BALDE — Alternance Master 2 Data/IA — Septembre 2026
+# Cible : Data Analyst, Business Analyst, Consultant Data/IA, Chef de projet IA
+# Zone : Île-de-France (Paris + petite couronne)
+
+# ── JOBBOARDS FRANÇAIS ────────────────────────────────────────────────────────
+
+job_boards:
+
+  - name: "Welcome to the Jungle"
+    url: "https://www.welcometothejungle.com"
+    search_urls:
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=data+analyst+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=business+analyst+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=consultant+data+IA+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=chef+de+projet+data+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=conduite+changement+digital+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=democratisation+IA+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=adoption+IA+formation+alternance&aroundQuery=Paris"
+      - "https://www.welcometothejungle.com/fr/jobs?refinementList[contract_type][]=apprenticeship&query=Power+BI+alternance&aroundQuery=Paris"
+
+  - name: "LinkedIn"
+    url: "https://www.linkedin.com"
+    search_urls:
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+data+analyst+master&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+business+analyst+data&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+consultant+data+IA&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+chef+projet+IA+data&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+conduite+changement+digital&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+democratisation+data+IA&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+gestion+projet+data&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+transformation+digitale+IA&location=%C3%8Ele-de-France&f_JT=I"
+      - "https://www.linkedin.com/jobs/search/?keywords=alternance+Power+BI+data+management&location=%C3%8Ele-de-France&f_JT=I"
+
+  - name: "Indeed France"
+    url: "https://fr.indeed.com"
+    search_urls:
+      - "https://fr.indeed.com/jobs?q=alternance+data+analyst+master&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+business+analyst+data+IA&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+consultant+data+IA&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+chef+projet+data&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+conduite+changement+IA&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+Power+BI+reporting&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+transformation+digitale+data&l=%C3%8Ele-de-France"
+      - "https://fr.indeed.com/jobs?q=alternance+adoption+IA+formation&l=%C3%8Ele-de-France"
+
+  - name: "Jooble France"
+    url: "https://fr.jooble.org"
+    search_urls:
+      - "https://fr.jooble.org/emploi-alternance-data-analyst/Ile+de+France"
+      - "https://fr.jooble.org/emploi-alternance-business-analyst/Paris"
+      - "https://fr.jooble.org/emploi-alternance-consultant-data-IA/Paris"
+
+  - name: "Hellowork"
+    url: "https://www.hellowork.com"
+    search_urls:
+      - "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=alternance+data+analyst&l=Paris&c=Alternance"
+      - "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=alternance+business+analyst+data&l=Paris&c=Alternance"
+      - "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=alternance+consultant+IA&l=Paris&c=Alternance"
+
+  - name: "Apec"
+    url: "https://www.apec.fr"
+    search_urls:
+      - "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=alternance+data+analyst&lieu=75&typeContrat=Alternance"
+      - "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=alternance+business+analyst+IA&lieu=75&typeContrat=Alternance"
+      - "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=alternance+gestion+projet+data&lieu=75&typeContrat=Alternance"
+
+  - name: "Alternance.fr"
+    url: "https://www.alternance.fr"
+    search_urls:
+      - "https://www.alternance.fr/offres-alternance?q=data+analyst&localisation=Paris"
+      - "https://www.alternance.fr/offres-alternance?q=business+analyst+data&localisation=Paris"
+      - "https://www.alternance.fr/offres-alternance?q=consultant+IA+data&localisation=Paris"
+      - "https://www.alternance.fr/offres-alternance?q=chef+projet+digital&localisation=Paris"
+
+  - name: "L'Étudiant Emploi"
+    url: "https://www.letudiant.fr"
+    search_urls:
+      - "https://www.letudiant.fr/jobsstages/alternance/recherche.html?terms=data+analyst&location=Paris"
+      - "https://www.letudiant.fr/jobsstages/alternance/recherche.html?terms=business+analyst+IA&location=Paris"
+
+  - name: "Monster France"
+    url: "https://www.monster.fr"
+    search_urls:
+      - "https://www.monster.fr/emploi/recherche/?q=alternance-data-analyst&where=Paris"
+      - "https://www.monster.fr/emploi/recherche/?q=alternance-business-analyst-data&where=Paris"
+
+  - name: "Regionsjob / Keljob"
+    url: "https://www.keljob.com"
+    search_urls:
+      - "https://www.keljob.com/offre-emploi/alternance/data-analyst/paris"
+      - "https://www.keljob.com/offre-emploi/alternance/business-analyst/paris"
+
+# ── ENTREPRISES CIBLES (portails carrières directs) ───────────────────────────
+
+companies:
+
+  # Banque / Finance
+  - name: "Groupe BPCE"
+    career_url: "https://recrutement.bpce.fr"
+    search_query: "alternance data IA"
+    priority: high
+
+  - name: "BNP Paribas"
+    career_url: "https://group.bnpparibas/emploi-carriere"
+    search_query: "alternance data analyst business analyst IA"
+    priority: high
+
+  - name: "Société Générale"
+    career_url: "https://careers.societegenerale.com"
+    search_query: "alternance data analyst transformation digitale"
+    priority: high
+
+  - name: "Crédit Agricole"
+    career_url: "https://www.credit-agricole.com/finance/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: high
+
+  - name: "AXA"
+    career_url: "https://www.axa.com/fr/carrieres"
+    search_query: "alternance data analyst IA chef projet"
+    priority: high
+
+  - name: "Natixis"
+    career_url: "https://www.natixis.com/fr/rejoignez-nous"
+    search_query: "alternance data IA business analyst"
+    priority: high
+
+  - name: "La Banque Postale"
+    career_url: "https://www.labanquepostale.fr/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Crédit Mutuel"
+    career_url: "https://recrutement.creditmutuel.fr"
+    search_query: "alternance data analyst"
+    priority: medium
+
+  - name: "Caisse d'Épargne"
+    career_url: "https://www.caisse-epargne.fr/recrutement"
+    search_query: "alternance data IA"
+    priority: medium
+
+  # Conseil / ESN
+  - name: "Capgemini"
+    career_url: "https://www.capgemini.com/fr-fr/carrieres"
+    search_query: "alternance data analyst business analyst IA"
+    priority: high
+
+  - name: "Accenture France"
+    career_url: "https://www.accenture.com/fr-fr/careers"
+    search_query: "alternance data analyst IA transformation"
+    priority: high
+
+  - name: "Sopra Steria"
+    career_url: "https://www.soprasteria.com/fr/nous-rejoindre"
+    search_query: "alternance data analyst business analyst"
+    priority: high
+
+  - name: "Wavestone"
+    career_url: "https://www.wavestone.com/fr/rejoignez-nous"
+    search_query: "alternance data management IA"
+    priority: high
+
+  - name: "Talan"
+    career_url: "https://talan.com/fr/rejoignez-nous"
+    search_query: "alternance data analyst IA"
+    priority: high
+
+  - name: "Devoteam"
+    career_url: "https://www.devoteam.com/fr/carrieres"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Sia Partners"
+    career_url: "https://www.sia-partners.com/fr/recrutement"
+    search_query: "alternance data analyst IA transformation"
+    priority: medium
+
+  - name: "Alten"
+    career_url: "https://www.alten.fr/nous-rejoindre"
+    search_query: "alternance data analyst business analyst"
+    priority: medium
+
+  - name: "CGI France"
+    career_url: "https://www.cgi.com/france/fr-fr/careers"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "IBM France"
+    career_url: "https://www.ibm.com/fr-fr/employment"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Assurance
+  - name: "Generali France"
+    career_url: "https://www.generali.fr/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Allianz France"
+    career_url: "https://www.allianz.fr/recrutement"
+    search_query: "alternance data analyst"
+    priority: medium
+
+  - name: "Malakoff Humanis"
+    career_url: "https://www.malakoffhumanis.com/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Télécoms / Tech
+  - name: "Orange"
+    career_url: "https://recrutement.orange.fr"
+    search_query: "alternance data analyst IA chef projet"
+    priority: high
+
+  - name: "Bouygues Telecom"
+    career_url: "https://recrutement.bouyguestelecom.fr"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "SFR"
+    career_url: "https://recrutement.sfr.fr"
+    search_query: "alternance data analyst"
+    priority: medium
+
+  - name: "Thales"
+    career_url: "https://www.thalesgroup.com/fr/global/carrieres"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Atos"
+    career_url: "https://atos.net/fr/carrieres"
+    search_query: "alternance data analyst IA business analyst"
+    priority: medium
+
+  - name: "Dassault Systèmes"
+    career_url: "https://www.3ds.com/fr/carrieres"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Retail / Distribution
+  - name: "LVMH"
+    career_url: "https://www.lvmh.fr/talents"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "L'Oréal"
+    career_url: "https://careers.loreal.com/fr_FR"
+    search_query: "alternance data analyst business analyst"
+    priority: high
+
+  - name: "Carrefour"
+    career_url: "https://www.carrefour.com/fr/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Decathlon"
+    career_url: "https://careers.decathlon.com/fr_FR"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Énergie / Utilities
+  - name: "Engie"
+    career_url: "https://www.engie.com/carrieres"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "EDF"
+    career_url: "https://www.edf.fr/groupe-edf/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Enedis"
+    career_url: "https://www.enedis.fr/recrutement"
+    search_query: "alternance data analyst chef projet"
+    priority: high
+
+  # Transports / Mobilité
+  - name: "SNCF"
+    career_url: "https://www.sncf.com/fr/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "RATP"
+    career_url: "https://www.ratp.fr/recrutement"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Air France"
+    career_url: "https://careers.airfranceklm.com/fr"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Santé / Pharma
+  - name: "Sanofi"
+    career_url: "https://www.sanofi.com/fr/talent"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  - name: "Doctolib"
+    career_url: "https://careers.doctolib.fr"
+    search_query: "alternance data analyst IA"
+    priority: medium
+
+  # Startups / Scale-ups IA
+  - name: "Mistral AI"
+    career_url: "https://mistral.ai/fr/careers"
+    search_query: "alternance data"
+    priority: medium
+
+  - name: "Contentsquare"
+    career_url: "https://contentsquare.com/fr/carrieres"
+    search_query: "alternance data analyst"
+    priority: medium
+
+  - name: "Dataiku"
+    career_url: "https://www.dataiku.com/company/careers"
+    search_query: "alternance data"
+    priority: medium
+
+  - name: "Meero"
+    career_url: "https://www.meero.com/fr/carrieres"
+    search_query: "alternance data analyst"
+    priority: low
+
+# ── REQUÊTES DE RECHERCHE GLOBALES ───────────────────────────────────────────
+# Utilisées par /career-ops scan pour balayer tous les jobboards
+
+search_queries:
+  # Rôles principaux
+  - "alternance data analyst master 2 Paris 2026"
+  - "alternance business analyst data IA Île-de-France"
+  - "alternance consultant data IA Paris"
+  - "alternance chef de projet data management Paris"
+  - "alternance gestion de projet IA digital Paris"
+  - "alternance conduite du changement data IA"
+  - "alternance démocratisation data IA formation"
+  - "alternance adoption IA transformation digitale"
+  - "alternance data management Power BI Paris"
+  - "alternance consultant transformation digitale IA"
+  - "alternance chargé de projet data Paris"
+  - "alternance data storytelling reporting Paris"
+  - "alternance analytics business intelligence Paris"
+  - "alternance KNIME Power BI Tableau alternance"
+  - "alternance acculturation IA formation interne"
+  - "alternance product owner data IA Paris"
+  - "alternance MOA data SI Paris"
+  - "alternance data analyst conseil ESN Paris"
+  - "alternance IA générative LLM Paris master"
+  - "alternance prompt engineering IA Paris"
